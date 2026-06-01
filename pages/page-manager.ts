@@ -1,7 +1,7 @@
 import { Page } from "@playwright/test";
-import { NavigationPage } from "../page-Object/navigationPage.spec";
-import { DatepickRangePage } from "../page-Object/datepickRangePage";
-import { loginForm } from "./loginForm";
+import { NavigationPage } from "./navigation.page";
+import { DatepickRangePage } from "./datepicker.page";
+import { loginForm } from "./login-form.page";
 
 
 
